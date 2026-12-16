@@ -1,0 +1,6 @@
+[gd_resource type="SystemFont" format=3]
+
+[resource]
+font_names = PackedStringArray("Bahnschrift", "Roboto Condensed", "DejaVu Sans", "Arial")
+font_weight = 600
+font_stretch = 85

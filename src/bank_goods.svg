@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="136" viewBox="0 0 400 136">
+  <defs>
+    <linearGradient id="top" x1="0" x2="0.9" y1="0" y2=".6">
+      <stop stop-color="#ffdc6b"/><stop offset=".46" stop-color="#fff5aa"/><stop offset="1" stop-color="#efac37"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#fff5d5"/><stop offset=".42" stop-color="#9bbac6"/><stop offset="1" stop-color="#527285"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(200)">
+    <ellipse cx="101" cy="94" rx="74" ry="15" fill="#071729" opacity=".42"/>
+    <path d="M25 81L37 53L121 30L162 45L174 75L76 103Z" fill="#ad5919" stroke="#1b2532" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M76 102L82 69L162 45L173 74Z" fill="#e1a12b"/>
+    <path d="M37 53L121 30L162 45L82 70Z" fill="url(#top)" stroke="#ffed96" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M49 73L55 61L72 67L71 81Z" fill="#edb037" opacity=".65"/>
+    <path d="M91 80L154 61" stroke="#ffd053" stroke-width="2.6"/>
+    <path d="M84 55L106 48M92 57L115 50" stroke="#c18527" stroke-width="2.2"/>
+  </g>
+  <ellipse cx="101" cy="99" rx="66" ry="10" fill="#071729" opacity=".42"/>
+  <g transform="rotate(-25 100 68)">
+    <path d="M83 64H166Q178 64 175 51L169 50Q170 56 164 56H83Z" fill="url(#steel)" stroke="#142330" stroke-width="2"/>
+    <rect x="22" y="52" width="78" height="18" rx="7" stroke="#192331" stroke-width="3" fill="#de8246"/>
+    <path d="M34 55H86M41 59V67M48 59V67M55 59V67M62 59V67M69 59V67" stroke="#f9bd74" stroke-width="2.5"/>
+    <rect x="86" y="51" width="10" height="19" fill="url(#steel)"/>
+    <circle cx="30" cy="61" r="2.8" fill="#50392d"/>
+  </g>
+  <g transform="rotate(-8 100 68)">
+    <path d="M90 74H166V85H174V68H90Z" fill="url(#steel)" stroke="#122330" stroke-width="2"/>
+    <rect x="23" y="65" width="78" height="14" rx="6" stroke="#142330" stroke-width="2" fill="#568b9b"/>
+    <path d="M33 68H88" stroke="#94bfcd" stroke-width="2"/>
+    <rect x="88" y="64" width="10" height="15" fill="url(#steel)"/>
+  </g>
+</svg>
